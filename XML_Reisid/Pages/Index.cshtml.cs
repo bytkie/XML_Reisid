@@ -22,7 +22,7 @@ namespace XML_Reisid.Pages
             try
             {
                 var xmlPath = Path.Combine(_hostingEnvironment.ContentRootPath, "wwwroot", "database.xml");
-                var xsltPath = Path.Combine(_hostingEnvironment.ContentRootPath, "wwwroot", "Reisid.xslt");
+                var xsltPath = Path.Combine(_hostingEnvironment.ContentRootPath, "wwwroot", "reis.xslt");
 
                 if (!System.IO.File.Exists(xmlPath) || !System.IO.File.Exists(xsltPath))
                 {
